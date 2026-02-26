@@ -1,0 +1,29 @@
+{
+    "manifest_version": 3,
+    "name": "Diplo Booking Assistant",
+    "version": "1.0",
+    "description": "Helper overlay for Diplomatic Service appointments",
+    "permissions": [
+        "storage"
+    ],
+    "host_permissions": [
+        "*://service2.diplo.de/*",
+        "*://freecaptchabypass.com/*"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "*://service2.diplo.de/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "css": [
+                "styles.css"
+            ]
+        }
+    ]
+}

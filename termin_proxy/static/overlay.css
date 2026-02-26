@@ -1,0 +1,37 @@
+#diplo-overlay-panel {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    width: 200px;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    z-index: 10000;
+    border-radius: 8px;
+    font-family: sans-serif;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border: 1px solid #444;
+}
+
+#diplo-overlay-panel .header {
+    background: #333;
+    padding: 8px 12px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    font-weight: bold;
+    border-bottom: 1px solid #555;
+}
+
+#diplo-overlay-panel .content {
+    padding: 12px;
+}
+
+#diplo-overlay-panel label {
+    display: block;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+#diplo-overlay-panel #status-msg {
+    font-size: 0.9em;
+    margin-top: 5px;
+}
